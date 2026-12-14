@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+database/**/*.sqlite3
+database/**/*.db
+database/**/*.json
